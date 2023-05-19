@@ -57,7 +57,8 @@ class BaseBackend():
 
 ### Widget design proposal
 
-TBD.
+![235362061-95215eb2-cf9a-4197-ba8c-901a326e0e04](https://github.com/IceKhan13/purplecaffeine/assets/8796709/5efe2241-3823-498c-ae8a-2720321e6682)
+
 
 ### Api server
 
